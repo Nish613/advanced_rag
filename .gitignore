@@ -1,0 +1,11 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+qdrant_db/
+.streamlit/
+
+reference_pdfs/
+.env.*
+!.env.example
